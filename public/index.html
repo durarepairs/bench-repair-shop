@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bench &mdash; Διαχείριση Επισκευών</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">◍</span>
+        <span class="brand-name">BENCH</span>
+      </div>
+      <nav class="nav">
+        <a href="#/dashboard" data-route="dashboard" class="nav-link">Πίνακας Ελέγχου</a>
+        <a href="#/tickets" data-route="tickets" class="nav-link">Καρτέλες</a>
+        <a href="#/customers" data-route="customers" class="nav-link">Πελάτες</a>
+      </nav>
+      <button class="btn-new" id="new-ticket-btn">+ Νέα Καρτέλα</button>
+      <div class="sidebar-foot">Διαχείριση συνεργείου επισκευής κινητών &amp; ηλεκτρονικών</div>
+    </aside>
+    <main class="main" id="main">
+      <!-- view content injected here -->
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" id="modal-root"></div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

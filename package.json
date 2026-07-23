@@ -1,0 +1,15 @@
+{
+  "name": "repair-shop-manager",
+  "version": "1.0.0",
+  "description": "Job ticket tracking system for a phone/electronics repair shop",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --experimental-sqlite server.js",
+    "dev": "node --experimental-sqlite --watch server.js"
+  },
+  "license": "MIT"
+}
